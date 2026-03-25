@@ -25,8 +25,8 @@ Para reproducir este proyecto, utilizamos uv por su extrema rapidez en la gesti√
 
 1. Clonar el repositorio:
 ```bash
-git clone [https://github.com/TU_USUARIO/TU_REPOSITORIO.git]
-cd TU_REPOSITORIO
+git clone https://github.com/Estefi-Esteban/GeoData-Consulting-Covtype
+cd GeoData-Consulting-Covtype
 ```
 
 2. Sincronizar el entorno (Recomendado):
